@@ -1,0 +1,13 @@
+{
+  "name": "Luxe Trails",
+  "short_name": "Luxe Trails",
+  "description": "Private, fully-guided luxury expeditions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A2529",
+  "theme_color": "#0A2529",
+  "icons": [
+    { "src": "favicon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
